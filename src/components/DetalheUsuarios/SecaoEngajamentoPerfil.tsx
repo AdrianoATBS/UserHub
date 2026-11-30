@@ -1,0 +1,50 @@
+import { MdPieChartOutline } from "react-icons/md";
+
+export default function SecaoEngajamentoPerfil() {
+    return(
+        <section className="w-full flex flex-col  gap-4 border border-[#BFC9C2]/40 
+         mt-4 rounded-lg p-4">
+            <div className="flex gap-2">
+                <MdPieChartOutline className="text-verde-principal text-2xl" />
+                <h2 className="text-[#320F22] font-semibold">Engajamento do Perfil</h2>
+            </div>
+
+            <div className="flex gap-4 items-center">
+                <div className="flex gap-2 relative">
+                    <div className="w-25 h-25 bg-conic from-verde-principal from-68%
+                     via-[#606200] via-92% to-[#BFC9C2] to-90% rounded-full"></div>
+                    
+                    <div className="w-20 h-20 bg-fundo-card rounded-full absolute
+                     top-2.5 left-2.5">
+                        <p className="text-verde-principal absolute top-1/2 left-1/2 
+                        transform -translate-x-1/2 -translate-y-1/2">90</p>
+                     </div>
+                </div>
+
+                <div className="flex flex-col gap-2 text-[#404944] text-xs">
+                    <div className="flex items-center gap-2">
+                        <div className="w-4 h-4 bg-verde-principal rounded-full"></div>
+                        <p>Interações Positivas (68%)</p>
+                    </div>
+                    <div className="flex items-center gap-2">
+                        <div className="w-4 h-4 bg-[#606200] rounded-full"></div>
+                        <p >Compartilhamentos (22%)</p>
+                    </div>
+                    <div className="flex items-center gap-2">
+                        <div className="w-4 h-4 bg-[#707974] rounded-full"></div>
+                        <p>Retenção Ativa (10%)</p>
+                    </div>
+                </div>
+
+            </div>
+                <div className="flex flex-col gap-2 ">
+                    <div className="flex justify-between items-center gap-2 ">
+                        <p className="text-xs text-[#404944] ">Taxa de Resposta</p>
+                        <p className="text-xs text-[#320F22] ">98% (menos de 15m)</p>
+                    </div>
+                    <div className="w-full h-2 bg-linear-to-r from-verde-principal  from-98%
+                     to-[#BFC9C2] to-0% rounded-full"></div>
+                </div>
+        </section>
+    )
+}
