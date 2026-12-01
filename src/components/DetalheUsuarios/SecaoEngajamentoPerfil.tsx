@@ -1,6 +1,6 @@
 import { MdPieChartOutline } from "react-icons/md";
-
-export default function SecaoEngajamentoPerfil() {
+import type { BuscarUsuarioPorId } from "../../types/BuscarUsuarioPorId";
+export default function SecaoEngajamentoPerfil({ usuario }: { usuario: BuscarUsuarioPorId }) {
     return(
         <section className="w-full flex flex-col  gap-4 border border-[#BFC9C2]/40 
          mt-4 rounded-lg p-4">
@@ -24,15 +24,15 @@ export default function SecaoEngajamentoPerfil() {
                 <div className="flex flex-col gap-2 text-[#404944] text-xs">
                     <div className="flex items-center gap-2">
                         <div className="w-4 h-4 bg-verde-principal rounded-full"></div>
-                        <p>Interações Positivas (68%)</p>
+                        <p>Interações Positivas {usuario.engajamento.interacoesPositivas}%</p>
                     </div>
                     <div className="flex items-center gap-2">
                         <div className="w-4 h-4 bg-[#606200] rounded-full"></div>
-                        <p >Compartilhamentos (22%)</p>
+                        <p >Compartilhamentos {usuario.engajamento.compartilhamentos}%</p>
                     </div>
                     <div className="flex items-center gap-2">
                         <div className="w-4 h-4 bg-[#707974] rounded-full"></div>
-                        <p>Retenção Ativa (10%)</p>
+                        <p>Retenção Ativa {usuario.engajamento.retencaoAtiva}%</p>
                     </div>
                 </div>
 

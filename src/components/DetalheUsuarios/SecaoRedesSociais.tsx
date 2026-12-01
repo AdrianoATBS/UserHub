@@ -1,6 +1,6 @@
 import { IoMdShare } from "react-icons/io";
-
-export default function SecaoRedesSociais() {
+import type { BuscarUsuarioPorId } from "../../types/BuscarUsuarioPorId";
+export default function SecaoRedesSociais({ usuario }: { usuario: BuscarUsuarioPorId }) {
     return(
         <section className="w-full flex flex-col gap-4 border border-[#BFC9C2]/40 mt-4 rounded-lg p-4">
                 <div className="flex gap-2 items-center ">
@@ -13,7 +13,7 @@ export default function SecaoRedesSociais() {
                      text-verde-principal font-bold text-sm">IN</div>
                     <div className="flex flex-col gap-1">
                         <h4 className="text-[#320F22] text-sm font-semibold">LinkedIn</h4>
-                        <p className="text-[#404944] text-xs">https://www.linkedin.com/in/usuario</p>
+                        <p className="text-[#404944] text-xs">{usuario.links.linkedin}</p>
                     </div>
                 </div>
                
@@ -22,7 +22,7 @@ export default function SecaoRedesSociais() {
                      text-verde-principal font-bold text-sm">Gh</div>
                     <div className="flex flex-col gap-1">
                         <h4 className="text-[#320F22] text-sm font-semibold">GitHub</h4>
-                        <p className="text-[#404944] text-xs">https://www.github.com/usuario</p>
+                        <p className="text-[#404944] text-xs">{usuario.links.github}</p>
                     </div>
                 </div>
                 
@@ -31,7 +31,7 @@ export default function SecaoRedesSociais() {
                      text-verde-principal font-bold text-sm">Inst</div>
                     <div className="flex flex-col gap-1">
                         <h4 className="text-[#320F22] text-sm font-semibold">Instagram</h4>
-                        <p className="text-[#404944] text-xs">https://www.instagram.com/usuario</p>
+                        <p className="text-[#404944] text-xs">{usuario.links.instagram}</p>
                     </div>
                 </div>
         </section>
