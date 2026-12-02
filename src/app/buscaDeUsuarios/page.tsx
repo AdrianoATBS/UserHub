@@ -1,7 +1,5 @@
 "use client"
-import Filtro from "../../components/BuscarUsuario/Filtro";
-import Titulo from "../../components/BuscarUsuario/Titulo";
-import CardUsuario from "../../components/BuscarUsuario/CardUsuario";
+import { Titulo, Filtro, CardUsuario } from "../../components/BuscarUsuario";
 import { userService } from "../../services/userService";
 import { useEffect, useState } from "react";
 import type { Usuario } from "../../types/Usuario";

@@ -1,10 +1,5 @@
 "use client"
-import SecaoInformacoesUsuario from "../../components/DetalheUsuarios/SecaoInformacoesUsuario";
-import SecaoTopo from "../../components/DetalheUsuarios/SecaoTopo";
-import SecaoFiltroPublicacoes from "../../components/DetalheUsuarios/SecaoFiltroPublicacoes";
-import SecaoCardPostagens from "../../components/DetalheUsuarios/SecaoCardPostagens";
-import SecaoEngajamentoPerfil from "../../components/DetalheUsuarios/SecaoEngajamentoPerfil";
-import SecaoRedesSociais from "../../components/DetalheUsuarios/SecaoRedesSociais";
+import { SecaoCardPostagens, SecaoEngajamentoPerfil, SecaoFiltroPublicacoes, SecaoInformacoesUsuario, SecaoRedesSociais, SecaoTopo } from "../../components/DetalheUsuarios";
 import { useState, useEffect } from "react";
 import type { BuscarUsuarioPorId } from "../../types/BuscarUsuarioPorId";
 import { buscarUsuarioPorId } from "../../services/buscarUsuarioPorId";
