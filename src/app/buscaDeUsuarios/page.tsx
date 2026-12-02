@@ -1,22 +1,10 @@
 "use client"
 import { Titulo, Filtro, CardUsuario } from "../../components/BuscarUsuario";
-import { userService } from "../../services/userService";
-import { useEffect, useState } from "react";
-import type { Usuario } from "../../types/Usuario";
-export default function BuscaDeUsuarios() {
-    const [usuarios, setUsuarios] = useState<Usuario[]>([]);
+import { useUsuarios}  from "../../hooks/useUsuarios";
 
-    useEffect(() => {
-        async function fetchUsuarios() {
-            try {
-                const dados = await userService();
-                setUsuarios(dados);
-            } catch (error) {
-                console.error(error);
-            }
-        }
-        fetchUsuarios();
-    }, []);
+export default function BuscaDeUsuarios() {
+
+    const  usuarios = useUsuarios();
     
     return(
         <main className="w-full min-h-screen  ">
@@ -26,7 +14,7 @@ export default function BuscaDeUsuarios() {
             </section>
 
             <section className="bg-[#F5F0E6]">
-                <CardUsuario usuarios={usuarios}/>
+                <CardUsuario usuarios={usuarios.usuarios}/>
             </section>
 
         </main>
