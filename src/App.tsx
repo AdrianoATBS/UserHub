@@ -1,5 +1,5 @@
 import { Header } from "./components/Header"
-import { Routes, Route } from "react-router-dom"
+import { Routes, Route, Navigate } from "react-router-dom"
 import BuscaDeUsuarios from "./app/buscaDeUsuarios/page"
 import DetalheDoUsuario from "./app/detalheDoUsuario/page"
 function App() {
@@ -10,7 +10,7 @@ function App() {
 
       <div className="w-full mx-auto  ">
         <Routes>
-          <Route path="/" element={<div></div>} />
+          <Route path="/" element={<Navigate to="/BuscaDeUsuarios" replace />} />
           <Route path="/buscaDeUsuarios" element={<BuscaDeUsuarios />} />
           <Route path="/detalheDoUsuario/:id" element={<DetalheDoUsuario />} />
         </Routes>
