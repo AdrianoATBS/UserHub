@@ -1,14 +1,14 @@
 import { IoIosStar } from "react-icons/io";
 import { BsThreeDotsVertical } from "react-icons/bs";
 import { IoMdShare } from "react-icons/io";
-
+import { Link } from "react-router-dom";
 export default function SecaoTopo() {
     return (
         <section className="w-full  mt-3">
-            <button className="w-fit border border-[#BFC9C2]/40 bg-fundo-card p-2 rounded-lg
-            text-sm text-verde-principal font-semibold ">
+            <Link to="/BuscaDeUsuarios" className="w-fit border border-[#BFC9C2]/40 bg-fundo-card p-2 rounded-lg
+            text-sm text-verde-principal font-semibold cursor-pointer  ">
                 ⬅ Voltar para Busca
-            </button>
+            </Link>
             <div className="flex gap-4 items-center mt-4">
                 <button className="flex gap-2 items-center border border-[#BFC9C2]/40 bg-verde-principal 
                 p-2 rounded-lg text-sm text-fundo-card font-semibold  ">
