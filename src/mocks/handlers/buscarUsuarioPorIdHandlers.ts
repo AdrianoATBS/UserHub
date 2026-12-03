@@ -24,16 +24,30 @@ const usuarios: BuscarUsuarioPorId[] = [
       github: "https://github.com",
       instagram: "https://instagram.com",
     },
-    postagens: {
+    postagens: [
+    {
       id: 101,
       nomeUsuario: "John Doe",
-      horario: "Há 2 horas",
+      horario: "2026-11-28",
       cargo: "Desenvolvedor Frontend",
+      popularidade: 150,
       descricao:
         "Acabei de finalizar a migração de um projeto inteiro para Tailwind CSS v4 e a performance ficou incrível!",
       img: "/img/post-frontend.jpg",
       tags: ["React", "TailwindCSS", "Frontend"],
     },
+    {
+      id: 102,
+      nomeUsuario: "John Doe",
+      horario: "2026-11-29",
+      cargo: "Desenvolvedor Frontend",
+      popularidade: 120,
+      descricao:
+        "Implementei uma nova funcionalidade em React que melhorou significativamente a experiência do usuário.",
+      img: "/img/post-react.jpg",
+      tags: ["React", "JavaScript", "Frontend"],
+    }
+  ],
     img: "/img/John.Doe.jpg",
   },
   {
@@ -58,18 +72,21 @@ const usuarios: BuscarUsuarioPorId[] = [
       github: "https://github.com",
       instagram: "https://instagram.com",
     },
-    postagens: {
+    postagens:[ {
       id: 102,
       nomeUsuario: "Jane Smith",
-      horario: "Há 5 horas",
+      horario: "2026-11-28",
       cargo: "Designer UI/UX",
+      popularidade: 120,
       descricao:
         "Novo guia de componentes acessível publicado no Figma! Confira as boas práticas de contraste e tipografia.",
       img: "/img/post-design.jpg",
       tags: ["UI/UX", "Figma", "DesignSystem"],
     },
+  ],
     img: "/img/Jane.Smith.jpg",
   },
+  
   {
     id: "3",
     nome: "Michael Johnson",
@@ -92,15 +109,19 @@ const usuarios: BuscarUsuarioPorId[] = [
       github: "https://github.com",
       instagram: "https://instagram.com",
     },
-    postagens: {
-      id: 103,
-      nomeUsuario: "Michael Johnson",
-      horario: "Ontem",
-      cargo: "Gerente de Projetos",
-      descricao:
-        "Comunicação clara e dailies objetivas economizam horas de retrabalho ao longo da sprint.",
-      tags: ["Agilidade", "Scrum", "Liderança"],
-    },
+    postagens: [
+      {
+        id: 103,
+        nomeUsuario: "Michael Johnson",
+        horario: "2026-11-28",
+        cargo: "Gerente de Projetos",
+        popularidade: 100,
+        descricao:
+          "Comunicação clara e dailies objetivas economizam horas de retrabalho ao longo da sprint.",
+        img: "/img/post-projetos.jpg",
+        tags: ["Agilidade", "Scrum", "Liderança"],
+      }
+    ],
     img: "/img/Michael.Johnson.jpg",
   },
   {
@@ -125,16 +146,19 @@ const usuarios: BuscarUsuarioPorId[] = [
       github: "https://github.com",
       instagram: "https://instagram.com",
     },
-    postagens: {
-      id: 104,
-      nomeUsuario: "Emily Davis",
-      horario: "Há 2 dias",
-      cargo: "Analista de Dados",
-      descricao:
-        "Montamos um dashboard preditivo que reduziu o churn mensal em 18% no último trimestre.",
-      img: "/img/post-dados.jpg",
-      tags: ["Dados", "Python", "Analytics"],
-    },
+    postagens: [
+      {
+        id: 104,
+        nomeUsuario: "Emily Davis",
+        horario: "2026-11-27",
+        cargo: "Analista de Dados",
+        popularidade: 120,
+        descricao:
+          "Montamos um dashboard preditivo que reduziu o churn mensal em 18% no último trimestre.",
+        img: "/img/post-dados.jpg",
+        tags: ["Dados", "Python", "Analytics"],
+      }
+    ],
     img: "/img/Emily.Davis.jpg",
   },
   {
@@ -159,15 +183,18 @@ const usuarios: BuscarUsuarioPorId[] = [
       github: "https://github.com",
       instagram: "https://instagram.com",
     },
-    postagens: {
-      id: 105,
-      nomeUsuario: "Roberta Silva",
-      horario: "Há 3 dias",
-      cargo: "Coordenadora de Marketing",
-      descricao:
-        "Conteúdo autêntico gera muito mais retenção do que anúncios genéricos. Testamos e comprovamos!",
-      tags: ["Marketing", "Growth", "Branding"],
-    },
+    postagens: [
+      {
+        id: 105,
+        nomeUsuario: "Roberta Silva",
+        horario: "2026-11-27",
+        cargo: "Coordenadora de Marketing",
+        popularidade: 150,
+        descricao:
+          "Conteúdo autêntico gera muito mais retenção do que anúncios genéricos. Testamos e comprovamos!",
+        tags: ["Marketing", "Growth", "Branding"],
+      }
+    ],
     img: "/img/Roberta.Silva.jpg",
   },
   {
@@ -192,15 +219,18 @@ const usuarios: BuscarUsuarioPorId[] = [
       github: "https://github.com",
       instagram: "https://instagram.com",
     },
-    postagens: {
-      id: 106,
-      nomeUsuario: "Carlos Oliveira",
-      horario: "Há 4 dias",
-      cargo: "Analista de Marketing",
-      descricao:
-        "Pequenos ajustes no SEO técnico dobraram nosso tráfego orgânico em apenas 60 dias.",
-      tags: ["SEO", "MarketingDigital", "Performance"],
-    },
+    postagens: [
+      {
+        id: 106,
+        nomeUsuario: "Carlos Oliveira",
+        horario: "2026-11-22",
+        cargo: "Analista de Marketing",
+        popularidade: 120,
+        descricao:
+          "Pequenos ajustes no SEO técnico dobraram nosso tráfego orgânico em apenas 60 dias.",
+        tags: ["SEO", "MarketingDigital", "Performance"],
+      }
+    ],
     img: "/img/Carlos.Oliveira.jpg",
   },{
   id: "7",
@@ -223,15 +253,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 107,
-    nomeUsuario: "Lucas Ferreira",
-    horario: "Há 3 horas",
-    cargo: "Desenvolvedor Backend",
-    descricao: "Uma API bem estruturada começa com boas decisões arquiteturais e contratos bem definidos.",
-    img: "/img/post-backend.jpg",
-    tags: ["Node.js", "Backend", "APIs"],
-  },
+  postagens: [
+    {
+      id: 107,
+      nomeUsuario: "Lucas Ferreira",
+      horario: "2026-11-28",
+      cargo: "Desenvolvedor Backend",
+      popularidade: 91,
+      descricao: "Uma API bem estruturada começa com boas decisões arquiteturais e contratos bem definidos.",
+      img: "/img/post-backend.jpg",
+      tags: ["Node.js", "Backend", "APIs"],
+    }
+  ],
   img: "/img/Lucas.Ferreira.jpg",
 },
 {
@@ -255,15 +288,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 108,
-    nomeUsuario: "Mariana Costa",
-    horario: "Há 6 horas",
-    cargo: "Desenvolvedora Frontend",
-    descricao: "Explorando novas possibilidades com React e TypeScript para construir interfaces cada vez melhores.",
-    img: "/img/post-react.jpg",
-    tags: ["React", "TypeScript", "Frontend"],
-  },
+  postagens: [
+    {
+      id: 108,
+      nomeUsuario: "Mariana Costa",
+      horario: "2026-11-28",
+      cargo: "Desenvolvedora Frontend",
+      popularidade: 95,
+      descricao: "Explorando novas possibilidades com React e TypeScript para construir interfaces cada vez melhores.",
+      img: "/img/post-react.jpg",
+      tags: ["React", "TypeScript", "Frontend"],
+    }
+  ],
   img: "/img/Mariana.Costa.jpg",
 },
 {
@@ -287,15 +323,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 109,
-    nomeUsuario: "Pedro Santos",
-    horario: "Há 1 dia",
-    cargo: "Engenheiro de Software",
-    descricao: "Clean Architecture não é sobre criar mais camadas, mas sobre organizar responsabilidades e proteger as regras de negócio.",
-    img: "/img/post-dotnet.jpg",
-    tags: ["CSharp", "DotNet", "Arquitetura"],
-  },
+  postagens: [
+    {
+      id: 109,
+      nomeUsuario: "Pedro Santos",
+      horario: "2026-11-29",
+      cargo: "Engenheiro de Software",
+      popularidade: 97,
+      descricao: "Clean Architecture não é sobre criar mais camadas, mas sobre organizar responsabilidades e proteger as regras de negócio.",
+      img: "/img/post-dotnet.jpg",
+      tags: ["CSharp", "DotNet", "Arquitetura"],
+    }
+  ],
   img: "/img/Pedro.Santos.jpg",
 },
 {
@@ -319,15 +358,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 110,
-    nomeUsuario: "Ana Martins",
-    horario: "Há 8 horas",
-    cargo: "Product Owner",
-    descricao: "Priorizar não significa fazer menos, mas garantir que estamos construindo aquilo que realmente gera valor.",
-    img: "/img/post-product.jpg",
-    tags: ["ProductManagement", "Scrum", "Gestão"],
-  },
+  postagens: [
+    {
+      id: 110,
+      nomeUsuario: "Ana Martins",
+      horario: "2026-10-30",
+      cargo: "Product Owner",
+      popularidade: 90,
+      descricao: "Priorizar não significa fazer menos, mas garantir que estamos construindo aquilo que realmente gera valor.",
+      img: "/img/post-product.jpg",
+      tags: ["ProductManagement", "Scrum", "Gestão"],
+    }
+  ],
   img: "/img/Ana.Martins.jpg",
 },
 {
@@ -351,15 +393,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 111,
-    nomeUsuario: "Gabriel Almeida",
-    horario: "Há 12 horas",
-    cargo: "Desenvolvedor Full Stack",
-    descricao: "Integrar frontend e backend exige contratos bem definidos e uma comunicação consistente entre as camadas.",
-    img: "/img/post-fullstack.jpg",
-    tags: ["FullStack", "React", "NodeJS"],
-  },
+  postagens: [
+    {
+      id: 111,
+      nomeUsuario: "Gabriel Almeida",
+      horario: "2026-11-28",
+      cargo: "Desenvolvedor Full Stack",
+      popularidade: 92,
+      descricao: "Integrar frontend e backend exige contratos bem definidos e uma comunicação consistente entre as camadas.",
+      img: "/img/post-fullstack.jpg",
+      tags: ["FullStack", "React", "NodeJS"],
+    }
+  ],
   img: "/img/Gabriel.Almeida.jpg",
 },
 {
@@ -383,15 +428,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 112,
-    nomeUsuario: "Beatriz Rodrigues",
-    horario: "Há 2 dias",
-    cargo: "UX Designer",
-    descricao: "Acessibilidade não deve ser uma etapa final do design, mas parte de todo o processo de criação.",
-    img: "/img/post-ux.jpg",
-    tags: ["UX", "Acessibilidade", "Design"],
-  },
+  postagens: [
+    {
+      id: 112,
+      nomeUsuario: "Beatriz Rodrigues",
+      horario: "2026-11-27",
+      cargo: "UX Designer",
+      popularidade: 96,
+      descricao: "Acessibilidade não deve ser uma etapa final do design, mas parte de todo o processo de criação.",
+      img: "/img/post-ux.jpg",
+      tags: ["UX", "Acessibilidade", "Design"],
+    }
+  ],
   img: "/img/Beatriz.Rodrigues.jpg",
 },
 {
@@ -415,15 +463,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 113,
-    nomeUsuario: "Rafael Gomes",
-    horario: "Há 1 dia",
-    cargo: "Analista de Sistemas",
-    descricao: "Sistemas bem projetados precisam considerar manutenção, escalabilidade e clareza desde o início.",
-    img: "/img/post-architecture.jpg",
-    tags: ["Arquitetura", "Sistemas", "SQL"],
-  },
+  postagens: [
+    {
+      id: 113,
+      nomeUsuario: "Rafael Gomes",
+      horario: "2026-11-27",
+      cargo: "Analista de Sistemas",
+      popularidade: 92,
+      descricao: "Sistemas bem projetados precisam considerar manutenção, escalabilidade e clareza desde o início.",
+      img: "/img/post-architecture.jpg",
+      tags: ["Arquitetura", "Sistemas", "SQL"],
+    }
+  ],
   img: "/img/Rafael.Gomes.jpg",
 },
 {
@@ -447,15 +498,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 114,
-    nomeUsuario: "Camila Pereira",
-    horario: "Há 3 dias",
-    cargo: "Analista de RH",
-    descricao: "Investir no desenvolvimento das pessoas é investir diretamente no crescimento das organizações.",
-    img: "/img/post-rh.jpg",
-    tags: ["RH", "Carreira", "Desenvolvimento"],
-  },
+  postagens: [
+    {
+      id: 114,
+      nomeUsuario: "Camila Pereira",
+      horario: "2026-11-27",
+      cargo: "Analista de RH",
+      popularidade: 88,
+      descricao: "Investir no desenvolvimento das pessoas é investir diretamente no crescimento das organizações.",
+      img: "/img/post-rh.jpg",
+      tags: ["RH", "Carreira", "Desenvolvimento"],
+    }
+  ],
   img: "/img/Camila.Pereira.jpg",
 },
 {
@@ -479,15 +533,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 115,
-    nomeUsuario: "Felipe Carvalho",
-    horario: "Há 5 horas",
-    cargo: "Desenvolvedor Mobile",
-    descricao: "Desenvolver para dispositivos móveis exige atenção especial à performance e à experiência do usuário.",
-    img: "/img/post-mobile.jpg",
-    tags: ["ReactNative", "Mobile", "JavaScript"],
-  },
+  postagens: [
+    {
+      id: 115,
+      nomeUsuario: "Felipe Carvalho",
+      horario: "2026-11-28",
+      cargo: "Desenvolvedor Mobile",
+      popularidade: 94,
+      descricao: "Desenvolver para dispositivos móveis exige atenção especial à performance e à experiência do usuário.",
+      img: "/img/post-mobile.jpg",
+      tags: ["ReactNative", "Mobile", "JavaScript"],
+    }
+  ],
   img: "/img/Felipe.Carvalho.jpg",
 },
 {
@@ -511,15 +568,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 116,
-    nomeUsuario: "Juliana Ribeiro",
-    horario: "Há 7 horas",
-    cargo: "Analista de QA",
-    descricao: "Testes automatizados ajudam a identificar problemas cedo e dão mais segurança durante a evolução do sistema.",
-    img: "/img/post-testing.jpg",
-    tags: ["QA", "Vitest", "Testes"],
-  },
+  postagens: [
+    {
+      id: 116,
+      nomeUsuario: "Juliana Ribeiro",
+      horario: "2026-11-28",
+      cargo: "Analista de QA",
+      popularidade: 95,
+      descricao: "Testes automatizados ajudam a identificar problemas cedo e dão mais segurança durante a evolução do sistema.",
+      img: "/img/post-testing.jpg",
+      tags: ["QA", "Vitest", "Testes"],
+    }
+  ],
   img: "/img/Juliana.Ribeiro.jpg",
 },
 {
@@ -543,15 +603,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 117,
-    nomeUsuario: "Bruno Lima",
-    horario: "Há 10 horas",
-    cargo: "DevOps Engineer",
-    descricao: "Automatizar processos de integração e entrega reduz tarefas repetitivas e aumenta a confiabilidade das implantações.",
-    img: "/img/post-devops.jpg",
-    tags: ["DevOps", "Docker", "CICD"],
-  },
+  postagens: [
+    {
+      id: 117,
+      nomeUsuario: "Bruno Lima",
+      horario: "2026-11-28",
+      cargo: "DevOps Engineer",
+      popularidade: 93,
+      descricao: "Automatizar processos de integração e entrega reduz tarefas repetitivas e aumenta a confiabilidade das implantações.",
+      img: "/img/post-devops.jpg",
+      tags: ["DevOps", "Docker", "CICD"],
+    }
+  ],
   img: "/img/Bruno.Lima.jpg",
 },
 {
@@ -575,15 +638,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 118,
-    nomeUsuario: "Larissa Mendes",
-    horario: "Há 1 dia",
-    cargo: "Cientista de Dados",
-    descricao: "Modelos de aprendizado de máquina precisam de dados de qualidade e validação cuidadosa para gerar resultados confiáveis.",
-    img: "/img/post-datascience.jpg",
-    tags: ["Python", "MachineLearning", "IA"],
-  },
+  postagens: [
+    {
+      id: 118,
+      nomeUsuario: "Larissa Mendes",
+      horario: "2026-11-29",
+      cargo: "Cientista de Dados",
+      popularidade: 91,
+      descricao: "Modelos de aprendizado de máquina precisam de dados de qualidade e validação cuidadosa para gerar resultados confiáveis.",
+      img: "/img/post-datascience.jpg",
+      tags: ["Python", "MachineLearning", "IA"],
+    }
+  ],
   img: "/img/Larissa.Mendes.jpg",
 },
 {
@@ -607,15 +673,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 119,
-    nomeUsuario: "Thiago Nascimento",
-    horario: "Há 4 horas",
-    cargo: "Desenvolvedor Backend",
-    descricao: "Boas práticas de desenvolvimento tornam os serviços mais previsíveis, testáveis e fáceis de manter.",
-    img: "/img/post-java.jpg",
-    tags: ["Java", "SpringBoot", "Backend"],
-  },
+  postagens: [
+    {
+      id: 119,
+      nomeUsuario: "Thiago Nascimento",
+      horario: "2026-11-27",
+      cargo: "Desenvolvedor Backend",
+      popularidade: 96,
+      descricao: "Boas práticas de desenvolvimento tornam os serviços mais previsíveis, testáveis e fáceis de manter.",
+      img: "/img/post-java.jpg",
+      tags: ["Java", "SpringBoot", "Backend"],
+    }
+  ],
   img: "/img/Thiago.Nascimento.jpg",
 },
 {
@@ -639,15 +708,18 @@ const usuarios: BuscarUsuarioPorId[] = [
     github: "https://github.com",
     instagram: "https://instagram.com",
   },
-  postagens: {
-    id: 120,
-    nomeUsuario: "Isabela Rocha",
-    horario: "Há 2 dias",
-    cargo: "Gerente de Produto",
-    descricao: "Um bom produto nasce da combinação entre entendimento dos usuários, estratégia e execução consistente.",
-    img: "/img/post-product-management.jpg",
-    tags: ["Produto", "Estratégia", "Agilidade"],
-  },
+  postagens: [
+    {
+      id: 120,
+      nomeUsuario: "Isabela Rocha",
+      horario: "2026-11-27",
+      cargo: "Gerente de Produto",
+      popularidade: 94,
+      descricao: "Um bom produto nasce da combinação entre entendimento dos usuários, estratégia e execução consistente.",
+      img: "/img/post-product-management.jpg",
+      tags: ["Produto", "Estratégia", "Agilidade"],
+    }
+  ],
   img: "/img/Isabela.Rocha.jpg",
 },
 

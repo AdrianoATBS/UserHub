@@ -24,9 +24,10 @@ export type BuscarUsuarioPorId = {
         nomeUsuario: string;
         horario: string;
         cargo: string;
+        popularidade: number;
         descricao: string;
         img?: string;
         tags: string[];
-    }
+    }[];
     img?: string;
 }
