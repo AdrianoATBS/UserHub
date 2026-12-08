@@ -15,9 +15,9 @@ const usuarios: BuscarUsuarioPorId[] = [
     seguidores: 1200,
     projetos: 5,
     engajamento: {
-      interacoesPositivas: 94,
-      compartilhamentos: 78,
-      retencaoAtiva: 88,
+      interacoesPositivas: 35,
+      compartilhamentos: 45,
+      retencaoAtiva: 20,
     },
     links: {
       linkedin: "https://linkedin.com",
@@ -63,9 +63,9 @@ const usuarios: BuscarUsuarioPorId[] = [
     seguidores: 3450,
     projetos: 3,
     engajamento: {
-      interacoesPositivas: 98,
-      compartilhamentos: 91,
-      retencaoAtiva: 95,
+      interacoesPositivas: 20,
+      compartilhamentos: 30,
+      retencaoAtiva: 50,
     },
     links: {
       linkedin: "https://linkedin.com",
