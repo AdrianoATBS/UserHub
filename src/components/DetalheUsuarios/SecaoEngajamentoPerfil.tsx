@@ -1,18 +1,9 @@
 import { MdPieChartOutline } from "react-icons/md";
 import type { BuscarUsuarioPorId } from "../../types/BuscarUsuarioPorId";
+import { calculoEngajamento } from "../../utils/calculoEngajamento";
 export default function SecaoEngajamentoPerfil({ usuario }: { usuario: BuscarUsuarioPorId }) {
     
-    const engajamentoCores = usuario.engajamento.interacoesPositivas + 
-    usuario.engajamento.compartilhamentos;
-
-    const interacoes = usuario.engajamento.interacoesPositivas;
-    const compartilhamentos = usuario.engajamento.compartilhamentos;
-    const retencao = usuario.engajamento.retencaoAtiva;
-
-    const limiteInteracoes = interacoes;
-    const limiteCompartilhamentos = interacoes + compartilhamentos;
-    const limiteRetencao = interacoes + compartilhamentos + retencao;
-    
+    const engajamento = calculoEngajamento({usuario});
     return(
         <section className="w-full flex flex-col  gap-4 border border-[#BFC9C2]/40 
          mt-4 rounded-lg p-4">
@@ -25,10 +16,10 @@ export default function SecaoEngajamentoPerfil({ usuario }: { usuario: BuscarUsu
                 <div className="flex gap-2 relative">
                     <div style={{
                         background: `conic-gradient(
-                           var(--color-verde-principal) 0% ${limiteInteracoes}%,
-                            #606200 ${limiteInteracoes}% ${limiteCompartilhamentos}%,
-                            #707974 ${limiteCompartilhamentos}% ${limiteRetencao}%,
-                            #BFC9C2 ${limiteRetencao}% 100%
+                           var(--color-verde-principal) 0% ${engajamento.limiteInteracoes}%,
+                            #606200 ${engajamento.limiteInteracoes}% ${engajamento.limiteCompartilhamentos}%,
+                            #707974 ${engajamento.limiteCompartilhamentos}% ${engajamento.limiteRetencao}%,
+                            #BFC9C2 ${engajamento.limiteRetencao}% 100%
                         )`
                     }} 
                     className="w-25 h-25 rounded-full"></div>
@@ -36,7 +27,7 @@ export default function SecaoEngajamentoPerfil({ usuario }: { usuario: BuscarUsu
                     <div className="w-20 h-20 bg-fundo-card rounded-full absolute
                      top-2.5 left-2.5">
                         <p className="text-verde-principal absolute top-1/2 left-1/2 
-                        transform -translate-x-1/2 -translate-y-1/2">{engajamentoCores.toFixed(0)}</p>
+                        transform -translate-x-1/2 -translate-y-1/2">{engajamento.numeroDoMeioGrafico.toFixed(0)}</p>
                      </div>
                 </div>
 
