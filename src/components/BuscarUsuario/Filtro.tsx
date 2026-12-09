@@ -5,8 +5,13 @@ import { MdPeopleAlt } from "react-icons/md";
 import { FaHeart } from "react-icons/fa";
 import { useState } from "react";
 type FiltroTipo = "todos" | "favoritos";
+interface FiltroProps {
+    handleDadosDigitados: (dados: string) => void;
+}
 
-export default function Filtro() {
+
+
+export default function Filtro({ handleDadosDigitados }: FiltroProps) {
     const [filtroSelecionado, setFiltroSelecionado] = useState<FiltroTipo>("todos");
     const handleIsAtivo = () => {
         setFiltroSelecionado(filtroSelecionado === "todos" ? "favoritos" : "todos");
@@ -23,7 +28,7 @@ export default function Filtro() {
                 rounded-lg flex justify-center items-center shrink-0">
                     <IoSearchSharp className="text-2xl text-verde-secundario"/>
                 </div>
-                <input  type="text" placeholder="Buscar usuário por nome, @tag ou especialidade..." 
+                <input onChange={(e) => handleDadosDigitados(e.target.value)}  type="text" placeholder="Buscar usuário por nome, @tag ou especialidade..." 
                 className="min-w-0 flex-1 h-15  border border-[#6B7280] outline-none p-2 text-[#707974]" />
 
                 <div className="flex justify-center items-center bg-verde-secundario w-fit rounded-lg px-4 py-2
