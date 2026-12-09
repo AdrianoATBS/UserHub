@@ -107,6 +107,11 @@ export const userHandlers = [
                 id: 20, nome: 'Isabela Rocha', username: 'isabelarocha', 
                 email: 'isabela.rocha@example.com', cargo: 'Gerente de Produto', 
                 especialidade: 'Metodologias Ágeis', projetos: 3, img: '/img/Isabela.Rocha.jpg' 
+            },
+            {
+                id: 21, nome: 'Vinicius Almeida', username: 'vinicius almeida', 
+                email: 'vinicius.almeida@example.com', cargo: 'Desenvolvedor Full Stack', 
+                especialidade: 'JavaScript, React e Node.js', projetos: 7, img: '/img/Vinicius.Almeida.jpg' 
             }
         ])
     })

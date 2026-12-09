@@ -721,6 +721,41 @@ const usuarios: BuscarUsuarioPorId[] = [
     }
   ],
   img: "/img/Isabela.Rocha.jpg",
+  },
+  {
+  id: "21",
+  nome: "Vinicius Almeida",
+  email: "vinicius.almeida@example.com",
+  localizacao: "Rio de Janeiro, Brasil",
+  empresa: "TechSolutions",
+  descricao: "Desenvolvedor Full Stack com experiência em tecnologias modernas e abordagens de desenvolvimento ágil.",
+  identificacao: ["Desenvolvedor Full Stack", "JavaScript", "React", "Node.js"],
+  posts: 85,
+  seguidores: 1560,
+  projetos: 7,
+  engajamento: {
+    interacoesPositivas: 92,
+    compartilhamentos: 85,
+    retencaoAtiva: 88,
+  },
+  links: {
+    linkedin: "https://linkedin.com",
+    github: "https://github.com",
+    instagram: "https://instagram.com",
+  },
+  postagens: [
+    {
+      id: 121,
+      nomeUsuario: "Vinicius Almeida",
+      horario: "2026-11-28",
+      cargo: "Desenvolvedor Full Stack",
+      popularidade: 92,
+      descricao: "A programação moderna permite criar aplicações mais eficientes e com melhor experiência do usuário.",
+      img: "/img/post-fullstack.jpg",
+      tags: ["JavaScript", "React", "Node.js"],
+    }
+  ],
+  img: "/img/Vinicius.Almeida.jpg",
 },
 
 ];
