@@ -4,20 +4,24 @@ import { LuSlidersHorizontal } from "react-icons/lu";
 import { MdPeopleAlt } from "react-icons/md";
 import { FaHeart } from "react-icons/fa";
 import { useState } from "react";
+import type { Usuario } from "../../types/Usuario";
 type FiltroTipo = "todos" | "favoritos";
 interface FiltroProps {
     handleDadosDigitados: (dados: string) => void;
+    usuarios: Usuario[];
 }
 
 
 
-export default function Filtro({ handleDadosDigitados }: FiltroProps) {
+
+export default function Filtro({ handleDadosDigitados, usuarios}: FiltroProps) {
     const [filtroSelecionado, setFiltroSelecionado] = useState<FiltroTipo>("todos");
     const handleIsAtivo = () => {
         setFiltroSelecionado(filtroSelecionado === "todos" ? "favoritos" : "todos");
     }
+    
     const dados = [
-        { id: 1, nome: "Todos", quantidade: 28 },
+        { id: 1, nome: "Todos", quantidade: usuarios.length },
         { id: 2, nome: "Favoritos", quantidade: 19 },
     ];
 
