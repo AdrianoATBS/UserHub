@@ -9,7 +9,7 @@ export default function CardUsuario({usuarios}: {usuarios: Usuario[]}) {
             {usuarios.map((usuario) => (
             <div key={usuario.id} className="w-full border-2 border-[#BFC9C2]/40 bg-fundo-card shadow-md rounded-2xl p-4 mt-4 ">
                 <img src={usuario.img} alt={usuario.nome} className="border-4
-                 border-verde-leve rounded-2xl  w-18 h-18 object-cover object-top object-center  "></img>
+                 border-verde-leve rounded-2xl  w-18 h-18 object-cover object-top   "></img>
                 <div className="flex justify-end  rounded-lg "> 
                     <FaHeart className="text-verde-secundario text-2xl bg-[#FFF0F4] rounded-md 
                     h-8 w-8 p-1 -mt-15 mr-4" />
