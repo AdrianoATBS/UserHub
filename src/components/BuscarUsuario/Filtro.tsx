@@ -32,7 +32,8 @@ export default function Filtro({ handleDadosDigitados, usuarios}: FiltroProps) {
                 rounded-lg flex justify-center items-center shrink-0">
                     <IoSearchSharp className="text-2xl text-verde-secundario"/>
                 </div>
-                <input onChange={(e) => handleDadosDigitados(e.target.value)}  type="text" placeholder="Buscar usuário por nome, @tag ou especialidade..." 
+                <label htmlFor="buscarUsuario" className="sr-only">Buscar Usuário</label>
+                <input onChange={(e) => handleDadosDigitados(e.target.value)} id="buscarUsuario"  type="text" placeholder="Buscar usuário por nome, @tag ou especialidade..." 
                 className="min-w-0 flex-1 h-15  border border-[#6B7280] outline-none p-2 text-[#707974]" />
 
                 <div className="flex justify-center items-center bg-verde-secundario w-fit rounded-lg px-4 py-2
